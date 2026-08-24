@@ -1,0 +1,10 @@
+step 1: (turn on virtual environment)
+python -m venv chess-env
+.\chess-env\Scripts\Activate.ps1
+
+step 2: (run the playchess.py)
+python playchess.py
+
+step 3: (close and deactivate virtual environment) 
+deactivate
+
